@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% include 'menu.html' %}
+    <h1> RESULT</h1>
+    <form method="post" action="/result">
+        {% csrf_token %}
+        phy : <input type= "number" min="1" max="100" name="txt4" required autocomplete="off"/>
+        chem : <input type="number" name = "txt5" min="1" max="100" required autocomplete="off"/>
+        maths : <input type="number" name = "txt6" min="1" max="100" required autocomplete="off"/>
+        <input type="submit"/>
+    </form>
+</body>
+</html>

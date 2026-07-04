@@ -1,0 +1,11 @@
+<html>
+<body>
+<form method="post" action="/process" >
+{% csrf_token %}
+To : <input type="text" name="txt1" />
+Subject : <input type="text" name="txt2" />
+Body :<input type="text" name="txt3" />
+<input type="submit" />
+</form>
+</body>
+</html>
